@@ -4,4 +4,9 @@
     "price": 27700,
     "description": "最新的 Google 手機。"
   }
+  {
+    "name": "iPhone 18",
+    "price": 10000000,
+    "description": "最新的 Apple 手機。"
+  }
 ]
